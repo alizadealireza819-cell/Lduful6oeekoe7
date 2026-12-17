@@ -14,11 +14,6 @@ val VazirmatnFamily = FontFamily(
     Font(R.font.vazirmatn, FontWeight.Bold),
 )
 
-val SpaceGroteskFamily = FontFamily(
-    Font(R.font.space_grotesk, FontWeight.Normal),
-    Font(R.font.space_grotesk, FontWeight.Bold),
-)
-
 val AppTypography = Typography(
     displayLarge = TextStyle(
         fontFamily = VazirmatnFamily,
@@ -26,11 +21,29 @@ val AppTypography = Typography(
         fontSize = 38.sp,
         lineHeight = 46.sp,
     ),
+    displayMedium = TextStyle(
+        fontFamily = VazirmatnFamily,
+        fontWeight = FontWeight.Bold,
+        fontSize = 32.sp,
+        lineHeight = 40.sp,
+    ),
+    displaySmall = TextStyle(
+        fontFamily = VazirmatnFamily,
+        fontWeight = FontWeight.Bold,
+        fontSize = 26.sp,
+        lineHeight = 34.sp,
+    ),
     headlineLarge = TextStyle(
         fontFamily = VazirmatnFamily,
         fontWeight = FontWeight.Bold,
         fontSize = 28.sp,
         lineHeight = 36.sp,
+    ),
+    headlineMedium = TextStyle(
+        fontFamily = VazirmatnFamily,
+        fontWeight = FontWeight.Bold,
+        fontSize = 24.sp,
+        lineHeight = 32.sp,
     ),
     headlineSmall = TextStyle(
         fontFamily = VazirmatnFamily,
@@ -50,6 +63,12 @@ val AppTypography = Typography(
         fontSize = 16.sp,
         lineHeight = 24.sp,
     ),
+    titleSmall = TextStyle(
+        fontFamily = VazirmatnFamily,
+        fontWeight = FontWeight.Medium,
+        fontSize = 14.sp,
+        lineHeight = 20.sp,
+    ),
     bodyLarge = TextStyle(
         fontFamily = VazirmatnFamily,
         fontWeight = FontWeight.Normal,
@@ -62,6 +81,12 @@ val AppTypography = Typography(
         fontSize = 13.sp,
         lineHeight = 20.sp,
     ),
+    bodySmall = TextStyle(
+        fontFamily = VazirmatnFamily,
+        fontWeight = FontWeight.Normal,
+        fontSize = 12.sp,
+        lineHeight = 16.sp,
+    ),
     labelLarge = TextStyle(
         fontFamily = VazirmatnFamily,
         fontWeight = FontWeight.Bold,
@@ -69,10 +94,15 @@ val AppTypography = Typography(
         lineHeight = 20.sp,
     ),
     labelMedium = TextStyle(
-        fontFamily = SpaceGroteskFamily,
+        fontFamily = VazirmatnFamily,
         fontWeight = FontWeight.Bold,
         fontSize = 13.sp,
         lineHeight = 18.sp,
-        letterSpacing = 0.4.sp,
+    ),
+    labelSmall = TextStyle(
+        fontFamily = VazirmatnFamily,
+        fontWeight = FontWeight.Medium,
+        fontSize = 11.sp,
+        lineHeight = 16.sp,
     ),
 )

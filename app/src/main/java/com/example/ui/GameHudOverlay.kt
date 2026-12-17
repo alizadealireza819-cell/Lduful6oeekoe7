@@ -104,9 +104,7 @@ fun GameHudOverlay(
                         ) {
                             Text(
                                 text = "${hud.score}",
-                                style = MaterialTheme.typography.headlineSmall.copy(
-                                    fontFamily = MaterialTheme.typography.labelMedium.fontFamily,
-                                ),
+                                style = MaterialTheme.typography.headlineSmall,
                                 color = StarlightWhite,
                             )
                             if (hud.combo > 1) {

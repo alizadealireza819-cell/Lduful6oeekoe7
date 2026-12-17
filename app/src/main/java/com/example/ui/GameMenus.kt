@@ -344,9 +344,7 @@ private fun StatCard(
             Spacer(modifier = Modifier.height(4.dp))
             Text(
                 text = value,
-                style = MaterialTheme.typography.headlineSmall.copy(
-                    fontFamily = MaterialTheme.typography.labelMedium.fontFamily,
-                ),
+                style = MaterialTheme.typography.headlineSmall,
                 color = accent,
             )
         }
@@ -651,10 +649,7 @@ fun GameOverOverlay(
 
                 Text(
                     text = "${summary.score}",
-                    style = MaterialTheme.typography.displayLarge.copy(
-                        fontFamily = MaterialTheme.typography.labelMedium.fontFamily,
-                        fontWeight = FontWeight.Bold,
-                    ),
+                    style = MaterialTheme.typography.displayLarge,
                     color = NeonCyan,
                 )
 
