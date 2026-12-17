@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">مدار نئون</string>
+    <string name="game_subtitle">نبرد ستاره‌ای دو بعدی</string>
+    <string name="play_now">شروع بازی</string>
+    <string name="resume_game">ادامه بازی</string>
+    <string name="restart_game">شروع مجدد</string>
+    <string name="back_to_menu">بازگشت به منو</string>
+    <string name="hangar_title">آشیانه سفینه‌ها</string>
+    <string name="best_score">بهترین رکورد</string>
+    <string name="best_wave">بالاترین موج</string>
+    <string name="total_stars">ستاره‌های ذخیره</string>
+    <string name="score_label">امتیاز</string>
+    <string name="wave_label">موج</string>
+    <string name="combo_label">ضریب</string>
+    <string name="pulse_ready">موج پلاسما آماده</string>
+    <string name="pulse_charging">شارژ پلاسما</string>
+    <string name="game_over_title">پایان نبرد</string>
+    <string name="new_record_badge">رکورد جدید!</string>
+    <string name="paused_title">توقف بازی</string>
+    <string name="sound_on">صدا روشن</string>
+    <string name="sound_off">صدا خاموش</string>
+    <string name="haptics_on">لرزش روشن</string>
+    <string name="haptics_off">لرزش خاموش</string>
+    <string name="how_to_play_tip">برای حرکت انگشت خود را روی صفحه بکشید • با پر شدن انرژی، دکمه پلاسما را بزنید</string>
+    <string name="boss_warning">هشدار: فرمانده فضایی نزدیک می‌شود!</string>
+    <string name="cd_pause_game">توقف بازی</string>
+    <string name="cd_sound_toggle">تغییر وضعیت صدا</string>
+    <string name="cd_haptics_toggle">تغییر وضعیت لرزش</string>
+    <string name="cd_pulse_bomb">فعال‌سازی موج پلاسما</string>
+    <string name="cd_ship_hangar">انتخاب سفینه</string>
+    <string name="cd_close_dialog">بستن</string>
+    <string name="cd_hero_backdrop">پس‌زمینه سحابی فضایی</string>
+    <string name="cd_ship_preview">پیش‌نمایش سفینه</string>
+</resources>

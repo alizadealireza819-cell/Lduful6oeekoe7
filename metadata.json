@@ -1,0 +1,6 @@
+{
+  "name": "مدار نئون",
+  "description": "یک بازی آرکید دو بعدی فضایی پرهیجان با گرافیک نئونی، باس‌های موجی، قدرت‌های ویژه و امتیازدهی رکوردی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
